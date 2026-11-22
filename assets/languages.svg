@@ -5,44 +5,44 @@
 
   <!-- stacked bar -->
   <rect x="20" y="72" width="640" height="14" rx="7" fill="#21262d"/>
-  <rect x="20" y="72" width="224" height="14" fill="#3572A5"/>
-  <rect x="244" y="72" width="174" height="14" fill="#f1e05a"/>
-  <rect x="418" y="72" width="69" height="14" fill="#00ADD8"/>
-  <rect x="487" y="72" width="65" height="14" fill="#89e051"/>
-  <rect x="552" y="72" width="33" height="14" fill="#3178c6"/>
+  <rect x="20" y="72" width="217" height="14" fill="#3572A5"/>
+  <rect x="237" y="72" width="175" height="14" fill="#f1e05a"/>
+  <rect x="412" y="72" width="67" height="14" fill="#00ADD8"/>
+  <rect x="479" y="72" width="63" height="14" fill="#89e051"/>
+  <rect x="542" y="72" width="43" height="14" fill="#3178c6"/>
   <rect x="585" y="72" width="75" height="14" fill="#8b949e"/>
 
   <!-- rows -->
   <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">
     <circle cx="28" cy="110" r="5" fill="#3572A5"/>
     <text x="42" y="114" fill="#c9d1d9">Python</text>
-    <text x="620" y="114" fill="#8b949e" text-anchor="end">35.0%</text>
+    <text x="620" y="114" fill="#8b949e" text-anchor="end">33.9%</text>
     <rect x="160" y="105" width="430" height="8" rx="4" fill="#21262d"/>
-    <rect x="160" y="105" width="150" height="8" rx="4" fill="#3572A5"/>
+    <rect x="160" y="105" width="146" height="8" rx="4" fill="#3572A5"/>
     <circle cx="28" cy="134" r="5" fill="#f1e05a"/>
     <text x="42" y="138" fill="#c9d1d9">JavaScript</text>
-    <text x="620" y="138" fill="#8b949e" text-anchor="end">27.2%</text>
+    <text x="620" y="138" fill="#8b949e" text-anchor="end">27.4%</text>
     <rect x="160" y="129" width="430" height="8" rx="4" fill="#21262d"/>
-    <rect x="160" y="129" width="117" height="8" rx="4" fill="#f1e05a"/>
+    <rect x="160" y="129" width="118" height="8" rx="4" fill="#f1e05a"/>
     <circle cx="28" cy="158" r="5" fill="#00ADD8"/>
     <text x="42" y="162" fill="#c9d1d9">Go</text>
-    <text x="620" y="162" fill="#8b949e" text-anchor="end">10.7%</text>
+    <text x="620" y="162" fill="#8b949e" text-anchor="end">10.4%</text>
     <rect x="160" y="153" width="430" height="8" rx="4" fill="#21262d"/>
-    <rect x="160" y="153" width="46" height="8" rx="4" fill="#00ADD8"/>
+    <rect x="160" y="153" width="45" height="8" rx="4" fill="#00ADD8"/>
     <circle cx="28" cy="182" r="5" fill="#89e051"/>
     <text x="42" y="186" fill="#c9d1d9">Shell</text>
-    <text x="620" y="186" fill="#8b949e" text-anchor="end">10.2%</text>
+    <text x="620" y="186" fill="#8b949e" text-anchor="end">9.9%</text>
     <rect x="160" y="177" width="430" height="8" rx="4" fill="#21262d"/>
-    <rect x="160" y="177" width="44" height="8" rx="4" fill="#89e051"/>
+    <rect x="160" y="177" width="43" height="8" rx="4" fill="#89e051"/>
     <circle cx="28" cy="206" r="5" fill="#3178c6"/>
     <text x="42" y="210" fill="#c9d1d9">TypeScript</text>
-    <text x="620" y="210" fill="#8b949e" text-anchor="end">5.1%</text>
+    <text x="620" y="210" fill="#8b949e" text-anchor="end">6.7%</text>
     <rect x="160" y="201" width="430" height="8" rx="4" fill="#21262d"/>
-    <rect x="160" y="201" width="22" height="8" rx="4" fill="#3178c6"/>
+    <rect x="160" y="201" width="29" height="8" rx="4" fill="#3178c6"/>
     <circle cx="28" cy="230" r="5" fill="#8b949e"/>
     <text x="42" y="234" fill="#c9d1d9">HTML · C# · PowerShell · Java · Other</text>
-    <text x="620" y="234" fill="#8b949e" text-anchor="end">11.8%</text>
+    <text x="620" y="234" fill="#8b949e" text-anchor="end">11.6%</text>
     <rect x="160" y="225" width="430" height="8" rx="4" fill="#21262d"/>
-    <rect x="160" y="225" width="51" height="8" rx="4" fill="#8b949e"/>
+    <rect x="160" y="225" width="50" height="8" rx="4" fill="#8b949e"/>
   </g>
 </svg>
