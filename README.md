@@ -43,27 +43,27 @@ Building production tools for commerce platforms, account workflows, and develop
 | Language | Share |
 |---|---:|
 | **Python** | **34.9%** |
-| **JavaScript** | **27.0%** |
+| **JavaScript** | **26.9%** |
 | **Go** | **10.3%** |
 | **Shell** | **9.8%** |
-| **TypeScript** | **6.6%** |
+| **TypeScript** | **6.7%** |
 | **HTML** | **4.8%** |
 | Other | 6.7% |
 
 ```text
 Python       █████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  34.9%
-JavaScript   █████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  27.0%
+JavaScript   █████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  26.9%
 Go           █████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  10.3%
 Shell        █████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   9.8%
-TypeScript   ███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   6.6%
+TypeScript   ███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   6.7%
 HTML         ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   4.8%
 ```
 
 [![Python](https://img.shields.io/badge/Python-34.9%25-3572A5?style=flat-square&logo=python&logoColor=white)](https://wuzzstoreservice.github.io/#languages)
-[![JavaScript](https://img.shields.io/badge/JavaScript-27.0%25-f1e05a?style=flat-square&logo=javascript&logoColor=black)](https://wuzzstoreservice.github.io/#languages)
+[![JavaScript](https://img.shields.io/badge/JavaScript-26.9%25-f1e05a?style=flat-square&logo=javascript&logoColor=black)](https://wuzzstoreservice.github.io/#languages)
 [![Go](https://img.shields.io/badge/Go-10.3%25-00ADD8?style=flat-square&logo=go&logoColor=white)](https://wuzzstoreservice.github.io/#languages)
 [![Shell](https://img.shields.io/badge/Shell-9.8%25-89e051?style=flat-square&logo=shell&logoColor=black)](https://wuzzstoreservice.github.io/#languages)
-[![TypeScript](https://img.shields.io/badge/TypeScript-6.6%25-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://wuzzstoreservice.github.io/#languages)
+[![TypeScript](https://img.shields.io/badge/TypeScript-6.7%25-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://wuzzstoreservice.github.io/#languages)
 [![HTML](https://img.shields.io/badge/HTML-4.8%25-E34C26?style=flat-square&logo=html&logoColor=white)](https://wuzzstoreservice.github.io/#languages)
 <!-- END_SECTION:languages -->
 

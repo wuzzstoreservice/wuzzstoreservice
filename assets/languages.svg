@@ -6,10 +6,10 @@
   <!-- stacked bar -->
   <rect x="20" y="72" width="640" height="14" rx="7" fill="#21262d"/>
   <rect x="20" y="72" width="223" height="14" fill="#3572A5"/>
-  <rect x="243" y="72" width="173" height="14" fill="#f1e05a"/>
-  <rect x="416" y="72" width="66" height="14" fill="#00ADD8"/>
-  <rect x="482" y="72" width="63" height="14" fill="#89e051"/>
-  <rect x="545" y="72" width="42" height="14" fill="#3178c6"/>
+  <rect x="243" y="72" width="172" height="14" fill="#f1e05a"/>
+  <rect x="415" y="72" width="66" height="14" fill="#00ADD8"/>
+  <rect x="481" y="72" width="63" height="14" fill="#89e051"/>
+  <rect x="544" y="72" width="43" height="14" fill="#3178c6"/>
   <rect x="587" y="72" width="73" height="14" fill="#8b949e"/>
 
   <!-- rows -->
@@ -21,7 +21,7 @@
     <rect x="160" y="105" width="150" height="8" rx="4" fill="#3572A5"/>
     <circle cx="28" cy="134" r="5" fill="#f1e05a"/>
     <text x="42" y="138" fill="#c9d1d9">JavaScript</text>
-    <text x="620" y="138" fill="#8b949e" text-anchor="end">27.0%</text>
+    <text x="620" y="138" fill="#8b949e" text-anchor="end">26.9%</text>
     <rect x="160" y="129" width="430" height="8" rx="4" fill="#21262d"/>
     <rect x="160" y="129" width="116" height="8" rx="4" fill="#f1e05a"/>
     <circle cx="28" cy="158" r="5" fill="#00ADD8"/>
@@ -36,12 +36,12 @@
     <rect x="160" y="177" width="42" height="8" rx="4" fill="#89e051"/>
     <circle cx="28" cy="206" r="5" fill="#3178c6"/>
     <text x="42" y="210" fill="#c9d1d9">TypeScript</text>
-    <text x="620" y="210" fill="#8b949e" text-anchor="end">6.6%</text>
+    <text x="620" y="210" fill="#8b949e" text-anchor="end">6.7%</text>
     <rect x="160" y="201" width="430" height="8" rx="4" fill="#21262d"/>
     <rect x="160" y="201" width="29" height="8" rx="4" fill="#3178c6"/>
     <circle cx="28" cy="230" r="5" fill="#8b949e"/>
-    <text x="42" y="234" fill="#c9d1d9">HTML · C# · PowerShell · Java · Other</text>
-    <text x="620" y="234" fill="#8b949e" text-anchor="end">11.4%</text>
+    <text x="42" y="234" fill="#c9d1d9">HTML · C# · PowerShell · CSS · Other</text>
+    <text x="620" y="234" fill="#8b949e" text-anchor="end">11.5%</text>
     <rect x="160" y="225" width="430" height="8" rx="4" fill="#21262d"/>
     <rect x="160" y="225" width="49" height="8" rx="4" fill="#8b949e"/>
   </g>
